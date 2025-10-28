@@ -1,0 +1,6 @@
+@OneToOneAPI_Demo_A12_HostAddress = http://localhost:5196
+
+GET {{OneToOneAPI_Demo_A12_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
